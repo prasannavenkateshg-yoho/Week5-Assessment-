@@ -1,0 +1,13 @@
+.env
+**/.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+chroma_db/
+output/
+index_registry.json
+.pytest_cache/
+.DS_Store

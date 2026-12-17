@@ -1,0 +1,15 @@
+{"question": "How many days of paid annual vacation leave do full-time permanent employees receive per year?", "ground_truth": "20 days of paid annual vacation leave per calendar year.", "source": "hr_leave_policy.pdf", "page": 1}
+{"question": "When is a doctor's certificate mandatory for sick leave?", "ground_truth": "For medical absences longer than 3 consecutive working days.", "source": "hr_leave_policy.pdf", "page": 1}
+{"question": "What is the maximum number of unused annual leave days that can be carried forward?", "ground_truth": "Up to a maximum of 5 days may be carried forward.", "source": "hr_leave_policy.pdf", "page": 1}
+{"question": "Under Policy HR-204, how many consecutive years of service are required for a 30-day paid sabbatical?", "ground_truth": "5 consecutive years of service.", "source": "hr_leave_policy.pdf", "page": 2}
+{"question": "How many days in advance must a sabbatical application be submitted?", "ground_truth": "At least 60 days prior to the requested start date.", "source": "hr_leave_policy.pdf", "page": 2}
+{"question": "What are the required in-office days and core collaboration hours for hybrid employees?", "ground_truth": "Tuesday through Thursday in-office, with core hours 10:30 AM to 4:00 PM IST.", "source": "employee_handbook.docx", "page": "Section 1"}
+{"question": "How many weeks of paid parental leave do primary and secondary caregivers receive?", "ground_truth": "Primary caregivers receive 26 weeks and secondary caregivers receive 4 weeks.", "source": "employee_handbook.docx", "page": "Section 1"}
+{"question": "Under Policy FIN-112, what are the domestic daily meal and Tier-1 hotel reimbursement caps?", "ground_truth": "INR 1,800 per day for meals and INR 7,500 per night for Tier-1 hotels.", "source": "employee_handbook.docx", "page": "Section 2"}
+{"question": "How much is the remote home-office setup stipend and the expense claim deadline?", "ground_truth": "INR 25,000 one-time stipend; expense claims must be submitted within 15 calendar days.", "source": "employee_handbook.docx", "page": "Section 2"}
+{"question": "Under Policy BEN-305, how much annual budget is allocated for technical certifications?", "ground_truth": "INR 50,000 per fiscal year.", "source": "employee_handbook.docx", "page": "Section 2"}
+{"question": "What is Priya Nair's role, location, and manager?", "ground_truth": "Cloud Security Engineer in Bengaluru reporting to Karthik R.", "source": "company_hr_data.xlsx", "page": "Sheet:Employees Row 3"}
+{"question": "How many annual leave days does Arun Kumar (LV-9001) have remaining?", "ground_truth": "14 days remaining (6 days taken).", "source": "company_hr_data.xlsx", "page": "Sheet:Leaves Row 2"}
+{"question": "Does the company provide a pet bereavement leave allowance?", "ground_truth": "I don't know.", "source": "unanswerable", "page": "N/A"}
+{"question": "What is the reimbursement cap for international business-class flights to Europe?", "ground_truth": "I don't know.", "source": "unanswerable", "page": "N/A"}
+{"question": "What is Arun Kumar's personal home street address?", "ground_truth": "I don't know.", "source": "unanswerable", "page": "N/A"}
